@@ -2,9 +2,9 @@
 
 Maya answers the phone for real estate agents, in English, Spanish, Hindi or Bengali, and sends them the lead.
 
-**[Watch the 75-second demo](docs/media/maya-demo.mp4)** · **[Watch the longer demo on YouTube](https://www.youtube.com/watch?v=IEIG4mFNye4)** · **[Read the case study](https://nayansutradhar.com/projects/maya/)**
+**[Watch the 75-second demo](https://cdn.jsdelivr.net/gh/SutraNayan/maya@f3af8f5/docs/media/maya-demo.mp4)** · **[Watch the longer demo on YouTube](https://www.youtube.com/watch?v=IEIG4mFNye4)** · **[Read the case study](https://nayansutradhar.com/projects/maya/)**
 
-[![Maya's dashboard following a call, with a play button](docs/media/demo-poster.jpg)](docs/media/maya-demo.mp4)
+[![Maya's dashboard following a call, with a play button](docs/media/demo-poster.jpg)](https://cdn.jsdelivr.net/gh/SutraNayan/maya@f3af8f5/docs/media/maya-demo.mp4)
 
 **Status:** live as a pilot on her own phone number since December 2026. No client calls yet. Sending my missed calls to her is next.
 
