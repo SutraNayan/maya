@@ -1,0 +1,10 @@
+# The caller asks what a word means.
+id = "explain-term"
+
+[expect]
+reply = "yes"
+
+[[turns]]
+text = "Can you tell me what escrow means? I keep hearing the word."
+language = "en-US"
+pause_after_s = 3.0

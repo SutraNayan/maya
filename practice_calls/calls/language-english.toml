@@ -1,0 +1,6 @@
+# A buyer who speaks English.
+id = "language-english"
+
+[[turns]]
+text = "Hi, I'm looking to buy a three bedroom house in Duluth. Can you help me?"
+language = "en-US"

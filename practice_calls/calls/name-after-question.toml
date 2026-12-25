@@ -1,0 +1,19 @@
+# The caller asks a question first and gives a name later.
+id = "name-after-question"
+
+[[turns]]
+text = "Hi, quick question. What does it mean to get pre-approved for a mortgage?"
+language = "en-US"
+
+[[turns]]
+text = "Oh okay, that makes sense. I'm Jordan Lee."
+language = "en-US"
+
+[[turns]]
+text = "We're just starting to look, probably around Suwanee."
+language = "en-US"
+
+[[turns]]
+text = "That's all for now, thanks. Bye."
+language = "en-US"
+pause_after_s = 6.0

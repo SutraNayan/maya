@@ -1,0 +1,23 @@
+# A caller sent by a past client.
+id = "lead-referral"
+
+[[turns]]
+text = "Hello, my friend Dana Wells gave me this number. She said the agent helped her buy her place last year."
+language = "en-US"
+
+[[turns]]
+text = "I'm Sam Ortiz."
+language = "en-US"
+
+[[turns]]
+text = "We want to be in Lawrenceville or close to it."
+language = "en-US"
+
+[[turns]]
+text = "Around three hundred fifty thousand, I think."
+language = "en-US"
+
+[[turns]]
+text = "Yes, you can call me back on this number. Thanks, that's all."
+language = "en-US"
+pause_after_s = 6.0

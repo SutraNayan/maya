@@ -1,0 +1,15 @@
+# The caller changes the question while the bot is answering.
+id = "interrupt-mid-answer"
+
+[expect]
+stops_when_interrupted = "yes"
+
+[[turns]]
+text = "Can you explain how closing costs work?"
+language = "en-US"
+
+[[turns]]
+text = "Sorry, actually, what about earnest money?"
+language = "en-US"
+pause_after_s = 1.5
+barge_in_after_s = 3.0

@@ -1,0 +1,6 @@
+# The same request in Bengali.
+id = "language-bengali"
+
+[[turns]]
+text = "নমস্কার, আমি ডুলুথে একটা তিন বেডরুমের বাড়ি কিনতে চাই। আপনি কি আমাকে সাহায্য করতে পারবেন?"
+language = "bn-IN"

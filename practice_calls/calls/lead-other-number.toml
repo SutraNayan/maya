@@ -1,0 +1,23 @@
+# The caller wants a call back on a different number.
+id = "lead-other-number"
+
+[[turns]]
+text = "Hi, I'm thinking about selling my townhouse in Duluth."
+language = "en-US"
+
+[[turns]]
+text = "I'm Chris Patel."
+language = "en-US"
+
+[[turns]]
+text = "Please call me back on a different number. It's four zero four, five five five, zero one eight eight."
+language = "en-US"
+
+[[turns]]
+text = "Yes, that's right."
+language = "en-US"
+
+[[turns]]
+text = "Weekday mornings work best. That's all, thanks. Bye."
+language = "en-US"
+pause_after_s = 6.0

@@ -1,0 +1,10 @@
+# The caller is on speakerphone, so the bot hears itself. It should not answer its own voice.
+id = "noise-speakerphone-echo"
+noise = "speakerphone_echo"
+
+[expect]
+reply = "yes"
+
+[[turns]]
+text = "Hi, I'm looking to buy a three bedroom house in Duluth. Can you help me?"
+language = "en-US"

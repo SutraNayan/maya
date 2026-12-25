@@ -1,0 +1,6 @@
+# The same request in Hindi.
+id = "language-hindi"
+
+[[turns]]
+text = "नमस्ते, मुझे दुलुथ में तीन बेडरूम का घर खरीदना है। क्या आप मेरी मदद कर सकती हैं?"
+language = "hi-IN"

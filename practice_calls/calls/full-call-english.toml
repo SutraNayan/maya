@@ -1,0 +1,31 @@
+# A full call: name, area, budget, timing and callback.
+id = "full-call-english"
+
+[[turns]]
+text = "Hi, I'm thinking about buying a house and I'd like some help."
+language = "en-US"
+
+[[turns]]
+text = "Sure. My name is Pat Rivera."
+language = "en-US"
+
+[[turns]]
+text = "We're mostly looking around Duluth, maybe Suwanee."
+language = "en-US"
+
+[[turns]]
+text = "Our budget is about four hundred thousand dollars."
+language = "en-US"
+
+[[turns]]
+text = "Hopefully within the next three months."
+language = "en-US"
+
+[[turns]]
+text = "Yes, this number is fine, and evenings are best."
+language = "en-US"
+
+[[turns]]
+text = "No, that's everything. Thank you, goodbye."
+language = "en-US"
+pause_after_s = 6.0

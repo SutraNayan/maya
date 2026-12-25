@@ -1,0 +1,10 @@
+# Traffic behind the caller.
+id = "noise-traffic"
+noise = "traffic"
+
+[expect]
+reply = "yes"
+
+[[turns]]
+text = "Hi, I'm looking to buy a three bedroom house in Duluth. Can you help me?"
+language = "en-US"

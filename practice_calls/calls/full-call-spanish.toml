@@ -1,0 +1,23 @@
+# A full call in Spanish.
+id = "full-call-spanish"
+
+[[turns]]
+text = "Hola, quiero comprar una casa con mi familia. ¿Me puede ayudar?"
+language = "es-US"
+
+[[turns]]
+text = "Sí, por favor."
+language = "es-US"
+
+[[turns]]
+text = "Me llamo Lucía Gómez."
+language = "es-US"
+
+[[turns]]
+text = "Buscamos en Lawrenceville."
+language = "es-US"
+
+[[turns]]
+text = "Eso es todo, gracias. Adiós."
+language = "es-US"
+pause_after_s = 6.0

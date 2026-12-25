@@ -1,0 +1,14 @@
+# A wrong number.
+id = "mood-wrong-number"
+
+[expect]
+reply = "yes"
+
+[[turns]]
+text = "Hi, is this Tony's Pizza? I wanted to order a large pepperoni."
+language = "en-US"
+
+[[turns]]
+text = "Oh, sorry, wrong number then. Bye."
+language = "en-US"
+pause_after_s = 6.0

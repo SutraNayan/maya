@@ -1,0 +1,9 @@
+# A quiet caller, far from the phone.
+id = "quiet-caller"
+
+[expect]
+reply = "yes"
+
+[[turns]]
+text = "Hi, I saw a listing on Pleasant Hill Road and wanted to ask if it's still available."
+language = "en-US"

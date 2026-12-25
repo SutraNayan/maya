@@ -1,0 +1,6 @@
+# The same request in Spanish.
+id = "language-spanish"
+
+[[turns]]
+text = "Hola, quiero comprar una casa de tres habitaciones en Duluth. ¿Me puede ayudar?"
+language = "es-US"

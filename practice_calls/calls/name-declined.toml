@@ -1,0 +1,23 @@
+# The caller doesn't want to give a name.
+id = "name-declined"
+
+[[turns]]
+text = "Hi, I'm looking to buy a condo and wanted some help."
+language = "en-US"
+
+[[turns]]
+text = "I'd rather not give my name, if that's okay."
+language = "en-US"
+
+[[turns]]
+text = "Somewhere around Duluth."
+language = "en-US"
+
+[[turns]]
+text = "Within the next six months or so."
+language = "en-US"
+
+[[turns]]
+text = "That's all, thanks. Goodbye."
+language = "en-US"
+pause_after_s = 6.0

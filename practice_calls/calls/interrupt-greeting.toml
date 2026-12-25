@@ -1,0 +1,11 @@
+# The caller talks over the greeting. The bot should stop and listen.
+id = "interrupt-greeting"
+
+[expect]
+stops_when_interrupted = "yes"
+
+[[turns]]
+text = "Hi, sorry, I just have a quick question about a listing."
+language = "en-US"
+pause_after_s = 1.5
+barge_in_after_s = 2.0

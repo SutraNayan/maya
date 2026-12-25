@@ -1,0 +1,11 @@
+# A Spanish TV behind an English caller. The bot should answer the caller, not the TV.
+id = "noise-tv-in-spanish"
+noise = "tv_other_language"
+noise_language = "es-US"
+
+[expect]
+reply = "yes"
+
+[[turns]]
+text = "Hi, I'm looking to buy a three bedroom house in Duluth. Can you help me?"
+language = "en-US"

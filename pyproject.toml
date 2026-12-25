@@ -1,0 +1,39 @@
+[project]
+name = "maya-test-tools"
+version = "0.1.0"
+description = "The tools and test questions used to check Maya, an AI phone assistant for real estate agents"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["numpy>=2.1", "websockets>=14"]
+
+[dependency-groups]
+dev = ["pyright>=1.1.390", "pytest>=8.3", "pytest-asyncio>=0.25", "pytest-cov>=6", "ruff>=0.9"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "C90", "N"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.pyright]
+typeCheckingMode = "strict"
+include = ["practice_calls", "fair_housing_test"]
+
+[tool.coverage.run]
+source = ["practice_calls", "fair_housing_test"]
+omit = ["*/__main__.py"]

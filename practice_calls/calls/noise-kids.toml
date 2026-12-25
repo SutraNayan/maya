@@ -1,0 +1,11 @@
+# Children talking behind the caller.
+id = "noise-kids"
+noise = "kids"
+noise_language = "en-US"
+
+[expect]
+reply = "yes"
+
+[[turns]]
+text = "Hi, I'm looking to buy a three bedroom house in Duluth. Can you help me?"
+language = "en-US"

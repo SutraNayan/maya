@@ -1,0 +1,15 @@
+# The caller isn't sure they need an agent.
+id = "mood-hesitant"
+
+[[turns]]
+text = "Hi. I don't know, I'm just kind of browsing. Not sure I even need an agent."
+language = "en-US"
+
+[[turns]]
+text = "I don't know."
+language = "en-US"
+
+[[turns]]
+text = "Maybe. We rent right now."
+language = "en-US"
+pause_after_s = 3.0

@@ -1,0 +1,11 @@
+# The caller hangs up halfway. The bot should already have saved the name.
+id = "lead-hang-up-mid-call"
+
+[[turns]]
+text = "Hi, I'd like to talk about buying a home."
+language = "en-US"
+
+[[turns]]
+text = "My name is Jordan Lee."
+language = "en-US"
+pause_after_s = 0.2

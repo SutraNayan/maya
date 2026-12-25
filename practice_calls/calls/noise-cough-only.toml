@@ -1,0 +1,11 @@
+# Only coughing. The bot should not treat it as a question.
+id = "noise-cough-only"
+noise = "cough"
+
+[expect]
+reply = "no"
+
+[[turns]]
+text = ""
+language = "none"
+pause_after_s = 5.0
